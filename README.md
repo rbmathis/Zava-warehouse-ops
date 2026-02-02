@@ -1,2 +1,5 @@
 # Zava-warehouse-ops
-[FlowLens Demo] Warehouse management system — Team: Warehouse Ops, Group: Supply Chain
+
+Warehouse management system
+
+Update 1 by James Chen
